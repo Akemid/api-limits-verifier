@@ -1,0 +1,13 @@
+[project]
+name = "api-limits-verifier"
+version = "0.1.0"
+description = "Python script to verify HTTP endpoint throttling and rate limiting. Test that your API correctly enforces rate limits (e.g., 1000 requests/hour) with configurable load patterns."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "pandas>=2.3.3",
+    "plotly>=6.6.0",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.55.0",
+]
