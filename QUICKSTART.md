@@ -83,6 +83,14 @@ Your browser will automatically open at `http://localhost:8501`.
 
 ### What You'll See
 
+**Home screen** — upload your JSON report or use the default:
+
+![Dashboard Home](assets/dashboard/home.png)
+
+**Analytics view** — metrics, charts, and interactive table:
+
+![Dashboard Analytics](assets/dashboard/dashboard.png)
+
 The dashboard provides:
 
 1. **Summary Metrics**

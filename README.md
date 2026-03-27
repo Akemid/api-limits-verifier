@@ -194,6 +194,22 @@ The script generates a JSON file with detailed information:
 }
 ```
 
+### Dashboard Visualization
+
+Launch the interactive Streamlit dashboard to explore results visually:
+
+```bash
+streamlit run dashboard.py
+```
+
+**Home screen** — upload or select your JSON report:
+
+![Dashboard Home](assets/dashboard/home.png)
+
+**Analytics view** — charts, metrics, and interactive request table:
+
+![Dashboard Analytics](assets/dashboard/dashboard.png)
+
 ## 🔍 Results Interpretation
 
 ### ✅ Throttling Working Correctly
